@@ -1,19 +1,40 @@
-body{
+html{
+    height:100%;
     background-color: beige;
 }
 
+body{
+    height: 100%;
+}
+
+.container {
+    height:100%;
+    /* background-color: beige; */
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+}
+
 header{
+    background-color: beige;
     color: navy;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    flex-grow: 0.1;
+}
+
+main{
+    background-color: rgb(255, 249, 229);
+    flex-grow: 9.5;
 }
 
 nav{
-    background-color: white;
+    background-color: rgb(255, 238, 189);
     /* border: 2px solid black; */
     height: 60px;
     display: flex;
     /* justify-content: center; */
     align-items: center;
+    flex-grow: 0.3;
 }
 
 nav button{
