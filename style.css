@@ -1,6 +1,6 @@
 html{
     height:100%;
-    background-color: beige;
+    background-color: white;
 }
 
 body{
@@ -15,20 +15,56 @@ body{
     flex-direction: column;
 }
 
-header{
-    background-color: beige;
+.reviewcontainer{
+    height:100%;
+    /* background-color: beige; */
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+}
+
+.top{
+    background-color: white;
     color: navy;
+    font-size: x-large;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     flex-grow: 0.1;
+    display: flex;
+    flex-direction: row;
+}
+
+.topbox{
+    background-color: white;
+    color: navy;
+    font-size: large;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    flex-grow: 0.1;
+    display: flex;
+    flex-direction: column;
+}
+
+.hleft{
+    /* background-color: red; */
+    flex: 1;
+}
+ 
+.hright{
+    /* background-color: blue; */
+    flex: 1;
+}
+
+.hright img{
+    width:150px;
+    float: right;
 }
 
 main{
-    background-color: rgb(255, 249, 229);
+    background-color: white;
     flex-grow: 9.5;
 }
 
 nav{
-    background-color: rgb(255, 238, 189);
+    background-color: rgb(233, 231, 231);
     /* border: 2px solid black; */
     height: 60px;
     display: flex;
@@ -49,8 +85,8 @@ nav button{
 }
 
 nav button:hover{
-    background-color: cornsilk;
-    margin
+    background-color: rgb(215, 215, 215);
+    /* margin */
 }
 
 .reviews{
@@ -62,6 +98,44 @@ nav button:hover{
 
 .review{
     border: 2px solid rgb(87, 176, 255) ;
-    width: 300px;
-    height: 50px;
+    width: 1000px;
+    height: 25px;
+    text-align: center;
+    box-shadow: 5px 4px;
+}
+
+.book{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 300px;
+    margin-left: 200px
+}
+
+.published::before{
+    content: "|";
+    margin-right: 100px;
+    font-size:larger;
+}
+
+.ratings{
+    border: 1px solid rgb(0,0,0);
+    background-color: rgb(249, 249, 237);
+    width: fit-content;
+    padding: 4px;
+}
+
+.summary{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+}
+
+.back{
+    border: 0px solid rgb(0,0,0);
+    background-color: rgb(211, 211, 211);
+    padding: 10px;
+    width: calc(100%+1px);
+    flex: 1;
+}
+
+.hrev{
+    flex: 1;
 }
